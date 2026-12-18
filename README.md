@@ -67,9 +67,3 @@ I build **apps for LG webOS TVs, VR video tools, developer tooling, and small to
 [![Homebrew](assets/badges/homebrew.svg)](https://brew.sh/)
 [![Cloudflare](assets/badges/cloudflare.svg)](https://www.cloudflare.com/)
 [![Meta Quest](assets/badges/meta-quest.svg)](https://www.meta.com/quest/)
-
----
-
-## 📮 Contact
-
-- 🐦 [x.com/cheerchen37](https://x.com/cheerchen37)
